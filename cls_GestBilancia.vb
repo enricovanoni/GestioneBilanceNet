@@ -288,4 +288,20 @@
 
     End Sub
 
+    Public Sub Dispose()
+        Try
+            If SerialeBilancia2 IsNot Nothing Then
+                If SerialeBilancia2.IsOpen Then
+                    SerialeBilancia2.Close()
+                End If
+                SerialeBilancia2.Dispose()
+            End If
+        Catch ex As Exception
+            ' Gestione dell'errore se necessario
+            If SerialeBilancia2.IsOpen Then
+                SerialeBilancia2.Close()
+            End If
+            MsgBox(ex.InnerException)
+        End Try
+    End Sub
 End Class

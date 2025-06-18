@@ -1,12 +1,21 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <RootNamespace>GestioneBilance</RootNamespace>
+    <RootNamespace>VECOMPSerialPort</RootNamespace>
     <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>VECOMPSerialPort</AssemblyName>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <PlatformTarget>AnyCPU</PlatformTarget>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="RJCP.SerialPortStream" Version="3.0.1" />
+    <PackageReference Include="RJCP.SerialPortStream" Version="3.0.3" />
   </ItemGroup>
 
 </Project>
