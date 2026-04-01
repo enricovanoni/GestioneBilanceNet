@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <RootNamespace>VECOMPSerialPort</RootNamespace>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>VECOMPSerialPort</AssemblyName>
     <Platforms>AnyCPU;x86</Platforms>
   </PropertyGroup>
